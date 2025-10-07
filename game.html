@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini game chém hoa quả 🍉</title>
+    <link rel="stylesheet" href="game.css">
+
+</head>
+
+<body>
+<div id="game" style="width:800px;height:600px;">
+    <canvas id="c" width="800" height="600"></canvas>
+    <div class="overlay">
+        <div id="hud">
+            <span id="score">score: 0</span>
+            <span id="level">level: 0</span>
+        </div>
+    </div>
+    <div class="center" id="menu">
+        <h1>Chém hoa quả</h1>
+        <div class="small">Kéo chuật / chạm để chém . Tránh bom!</div>
+        <div style="margin-top: 12px;">
+            <button id="start">Start</button>
+        </div>
+    </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
