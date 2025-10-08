@@ -1,42 +1,63 @@
 body {
-    margin:0;
+    margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     background: #111;
-    color:#fff;
-    display:flex;
+    color: #fff;
+    display: flex;
     align-items: center;
     justify-content: center;
-    height:100vh;
+    height: 100vh;
 }
 
-#game{
+/* Vùng game */
+#game {
     border-radius: 12px;
-    background: linear-gradient(#0d1b2a, #071027);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
     position: relative;
     overflow: hidden;
+    transition: background 0.5s ease;
 }
 
-canvas{
+/* === 3 background === */
+#game.state-menu {
+    background: url("anh2.jfif") center/cover no-repeat;
+
+}
+
+#game.state-playing {
+    background: url("anh1.jfif") center/cover no-repeat;
+}
+
+#game.state-over {
+    background: url("anh3.jfif") center/cover no-repeat;
+}
+
+/* Canvas trong suốt */
+canvas {
     display: block;
     background: transparent;
+    width: 100%;
+    height: 100%;
 }
 
-.overlay{
+/* HUD */
+.overlay {
     position: absolute;
     left: 10px;
     top: 10px;
     z-index: 5;
 }
+
 .center {
-    position:absolute;
-    left:50%; top:50%;
-    transform:translate(-50%,-50%);
-    text-align:center;
-    z-index:10;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 10;
 }
 
-button{
+button {
     background: #ff7b00;
     color: #111;
     border: none;
@@ -46,18 +67,8 @@ button{
     cursor: pointer;
 }
 
-.small{
+.small {
     font-size: 14px;
     margin-top: 6px;
     opacity: 0.9;
-}
-
-#score{
-    font-size: 18px;
-    font-weight: 700;
-}
-
-#lives{
-    margin-left: 12px;
-    font-weight: 700;
 }

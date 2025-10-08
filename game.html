@@ -1,30 +1,40 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mini game chém hoa quả 🍉</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Game Chém Hoa Quả (Mini)</title>
     <link rel="stylesheet" href="game.css">
-
 </head>
 
 <body>
-<div id="game" style="width:800px;height:600px;">
+<div id="game" class="state-menu" style="width:800px;height:600px;">
     <canvas id="c" width="800" height="600"></canvas>
+
     <div class="overlay">
         <div id="hud">
-            <span id="score">score: 0</span>
-            <span id="level">level: 0</span>
+            <span id="score">Score: 0</span>
+            <span id="lives">Lives: 3</span>
         </div>
     </div>
+
+    <!-- Menu chính -->
     <div class="center" id="menu">
-        <h1>Chém hoa quả</h1>
-        <div class="small">Kéo chuật / chạm để chém . Tránh bom!</div>
-        <div style="margin-top: 12px;">
-            <button id="start">Start</button>
+        <h1>Chém Hoa Quả 🍉</h1>
+        <div class="small">Kéo chuột / chạm để chém. Tránh bom!</div>
+        <div style="margin-top:12px;">
+            <button id="startBtn">Bắt đầu</button>
         </div>
+    </div>
+
+    <!-- Màn hình Game Over -->
+    <div class="center" id="gameOver" style="display:none;">
+        <h1>Game Over 💥</h1>
+        <div id="finalScore" class="small">Điểm của bạn: 0</div>
+        <button id="restartBtn" style="margin-top:12px;">Chơi lại</button>
     </div>
 </div>
+
 <script src="game.js"></script>
 </body>
 </html>
